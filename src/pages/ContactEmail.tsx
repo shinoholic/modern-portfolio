@@ -40,7 +40,7 @@ Best regards,
 ${formData.name}
 ${formData.email}`;
 
-    const mailtoLink = `mailto:aegis@strelixcloud.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
+    const mailtoLink = `mailto:Shin@strelixcloud.com?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
     window.open(mailtoLink, '_blank');
   };
 
@@ -175,10 +175,10 @@ ${formData.email}`;
                   <p className="text-sm text-muted-foreground">
                     You can also reach me directly at{" "}
                     <a 
-                      href="mailto:aegis@strelixcloud.com" 
+                      href="mailto:Shin@strelixcloud.com" 
                       className="text-primary hover:text-accent hover:underline font-medium transition-colors duration-200"
                     >
-                      aegis@strelixcloud.com
+                      Shin@strelixcloud.com
                     </a>
                   </p>
                 </div>

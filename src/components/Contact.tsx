@@ -74,7 +74,7 @@ export const Contact = () => {
                       size="sm"
                       className="terminal-hover font-mono stagger-4 transition-all duration-300 hover:scale-105 hover:shadow-lg"
                       onClick={(event) => {
-                        navigator.clipboard.writeText('aegis');
+                        navigator.clipboard.writeText('Shin');
                         const button = event.currentTarget as HTMLButtonElement;
                         button.textContent = 'Username copied!';
                         setTimeout(() => {

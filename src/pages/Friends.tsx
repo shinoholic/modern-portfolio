@@ -67,12 +67,12 @@ const Friends = () => {
     ],
     "Special Persons": [
       {
-        name: "Aegis",
+        name: "Shin",
         title: "Bot & Backend Developer",
         skills: ["Python", "Node.js", "MongoDB"],
         status: "Busy",
-        discord: "aegis.dev",
-        avatar: `https://api.dicebear.com/7.x/avataaars/svg?seed=aegis`
+        discord: "Shin.dev",
+        avatar: `https://api.dicebear.com/7.x/avataaars/svg?seed=Shin`
       },
       {
         name: "Miorin",

@@ -2,17 +2,17 @@
 export const portfolioConfig = {
   // Personal Information
   personal: {
-    name: "Aegis",
+    name: "Shin",
     title: "Bot Developer",
-    tagline: "Hello, I'm Aegis, a professional bot developer specializing in modern digital solutions. I create reliable, scalable applications that help businesses grow and succeed online.",
-    email: "aegis@strelixcloud.com",
+    tagline: "Hello, I'm Shin, a professional bot developer specializing in modern digital solutions. I create reliable, scalable applications that help businesses grow and succeed online.",
+    email: "Shin@strelixcloud.com",
     location: "N/A",
-    avatar: "/src/assets/aegis.png"
+    avatar: "/src/assets/Shin.png"
   },
 
   // SEO & Meta
   seo: {
-    title: "Aegis - Bot Developer Portfolio",
+    title: "Shin - Bot Developer Portfolio",
     description: "Professional bot developer creating modern applications. View my portfolio showcasing recent projects and technical expertise.",
     keywords: ["bot developer", "discord.py", "python", "node.js", "discord bots", "automation"],
     ogImage: "/og-image.png"
@@ -122,10 +122,10 @@ export const portfolioConfig = {
   // Social Links
   social: {
     github: "https://github.com/AeroXDevs",
-    linkedin: "https://linkedin.com/in/aegis",
-    twitter: "https://twitter.com/aegis",
+    linkedin: "https://linkedin.com/in/Shin",
+    twitter: "https://twitter.com/Shin",
     youtube: "https://youtube.com/@aerox-devs?si=PfSlKrjWD_pV2SXb",
-    email: "mailto:aegis@strelixcloud.com"
+    email: "mailto:Shin@strelixcloud.com"
   },
 
   // Content Sections
